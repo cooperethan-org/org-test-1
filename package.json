@@ -1,0 +1,16 @@
+{
+  "name": "vulnerable-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "lodash": "4.17.4",
+    "express": "4.15.2",
+    "moment": "2.19.3",
+    "axios": "0.18.0",
+    "jquery": "3.3.1",
+    "bootstrap": "3.3.7",
+    "handlebars": "4.0.12",
+    "marked": "0.3.17",
+    "debug": "2.6.9",
+    "morgan": "1.9.0"
+  }
+}
